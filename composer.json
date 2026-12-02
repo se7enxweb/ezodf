@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezodf",
     "description": "Documents in and out of Exponential: imports Word, OpenDocument, RTF, PDF, Markdown, HTML, spreadsheets and presentations (files, folders, ZIP archives, web addresses) and exports any item as DOCX, PDF, ODT, RTF, EPUB or text, with LibreOffice as the converter, installed and switched on from the administration",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -18,7 +18,7 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=7.4",
-        "se7enxweb/ezpublish-legacy-installer": "*",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6",
         "ext-zip": "*",
         "ext-dom": "*"
     },
@@ -32,6 +32,7 @@
         "ext-curl": "Installs LibreOffice from the administration and reads web addresses"
     },
     "extra": {
+        "exponential-extension-name": "ezodf",
         "ezpublish-legacy-extension-name": "ezodf"
     }
 }
